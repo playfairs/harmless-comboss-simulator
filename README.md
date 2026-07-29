@@ -3,7 +3,9 @@
 become a comboss or sum shit
 
 >[!IMPORTANT]
-> I DO NOT ASSOCIATE MYSELF WITH COMKIDS, COM, OR ANY OTHER DEGENERATIVE ACTIVITIES.
+> I do **NOT** associate myself with **comkids**, **com**, or any other degenerative activities.
+> Extortion, Doxxing, Bricking, Blackmailing, Simswapping, and Swatting are all Federal or Similar crimes
+> and I do not condone any of them, do not repeat the actions or activities mentioned in this repository.
 
 ---
 
