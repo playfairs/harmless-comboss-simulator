@@ -1,31 +1,15 @@
-# Comboss Simulator
+# Harmless Comboss Simulator
 
-become a comboss or sum shit
+A fictional parody idle desktop simulator about rising from a nobody to a gloriously fake internet legend inside a comedy OS.
 
->[!IMPORTANT]
-> I do **NOT** associate myself with **comkids**, **com**, or any other degenerative activities.
-> Extortion, Doxxing, Bricking, Blackmailing, Simswapping, and Swatting are all Federal or Similar crimes
-> and I do not condone any of them, do not repeat the actions or activities mentioned in this repository.
+## What it is
 
----
+Harmless Comboss Simulator satirizes online ego, Discord clout, fake status, and terminally-online nonsense. Everything is exaggerated, fictional, and comedic.
 
-## What the FUCK is comboss simulator??
+## Features
 
-Comboss Simulator is a Simulator where you become a **comboss** and rise
-to be a **comlord**, why? Fuck if I know, I got bored.
-
----
-
-## What kind of stuff will this game have?
-
-Comboss Simulator will have actions such as:
-- Extorting
-- Simswapping
-- Swatting
-- Doxxing
-- Stalking
-- Bricking
-- Black Mail
-- Social Engineering
-- Opsec
-- Esex
+- A polished desktop shell with fake applications and windows
+- Idle progression for reputation, followers, drama, and money
+- A shop for ridiculous cosmetics and fake prestige
+- Save/load support so your ridiculous identity persists
+- A parody tone built around online performance instead of real-world harm

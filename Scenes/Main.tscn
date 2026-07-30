@@ -1,0 +1,117 @@
+[gd_scene load_steps=2 format=3 uid="uid://mainscene"]
+
+[ext_resource type="PackedScene" path="res://Scenes/Components/WindowFrame.tscn" id="1"]
+
+[node name="Main" type="Control"]
+
+[node name="Game" type="Node" parent="."]
+script = ExtResource("res://Scripts/Core/Game.cs")
+
+[node name="SaveManager" type="Node" parent="Game"]
+script = ExtResource("res://Scripts/Core/SaveManager.cs")
+
+[node name="DesktopUI" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("res://Scripts/UI/DesktopUI.cs")
+
+[node name="Background" type="ColorRect" parent="DesktopUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.13, 0.19, 0.29, 1)
+
+[node name="StatusLabel" type="Label" parent="DesktopUI"]
+anchors_preset = 14
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 320.0
+offset_bottom = 48.0
+theme_override_font_sizes/font_size = 18
+text = "Harmless Comboss Simulator"
+
+[node name="RankLabel" type="Label" parent="DesktopUI"]
+anchors_preset = 14
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = 24.0
+offset_top = 56.0
+offset_right = 320.0
+offset_bottom = 80.0
+text = "Followers: 0 · Drama: 0"
+
+[node name="AppGrid" type="VBoxContainer" parent="DesktopUI"]
+offset_left = 24.0
+offset_top = 120.0
+offset_right = 240.0
+offset_bottom = 360.0
+
+[node name="NotificationsPanel" type="Panel" parent="DesktopUI"]
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 320.0
+
+[node name="NotificationsList" type="VBoxContainer" parent="DesktopUI/NotificationsPanel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = -12.0
+
+[node name="WindowContainer" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TaskbarUI" type="Control" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -72.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("res://Scripts/UI/TaskbarUI.cs")
+
+[node name="Background" type="ColorRect" parent="TaskbarUI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09, 0.11, 0.16, 0.95)
+
+[node name="MoneyLabel" type="Label" parent="TaskbarUI"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 160.0
+offset_bottom = 48.0
+text = "Bits: 0"
+
+[node name="StatusLabel" type="Label" parent="TaskbarUI"]
+offset_left = 168.0
+offset_top = 24.0
+offset_right = 360.0
+offset_bottom = 48.0
+text = "Status"
+
+[node name="WindowButtons" type="HBoxContainer" parent="TaskbarUI"]
+offset_left = 420.0
+offset_top = 16.0
+offset_right = 760.0
+offset_bottom = 56.0

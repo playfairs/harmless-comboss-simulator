@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3 uid="uid://windowframe"]
+
+[ext_resource type="Script" path="res://Scripts/UI/WindowFrame.cs" id="1"]
+
+[node name="WindowFrame" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 500.0
+offset_bottom = 320.0
+script = ExtResource("res://Scripts/UI/WindowFrame.cs")
+
+[node name="Panel" type="Panel" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleBar" type="Panel" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 42.0
+grow_horizontal = 2
+
+[node name="TitleLabel" type="Label" parent="TitleBar"]
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 180.0
+offset_bottom = 30.0
+text = "Window"
+
+[node name="CloseButton" type="Button" parent="TitleBar"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -42.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = 36.0
+grow_horizontal = 0
+text = "X"
+
+[node name="Body" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 54.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
